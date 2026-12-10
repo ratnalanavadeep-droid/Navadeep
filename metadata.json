@@ -1,0 +1,6 @@
+{
+  "name": "KartPlus",
+  "description": "Curated marketplace across Fashion, Electronics, Beauty, and Home Living with instant delivery checks and seamless checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
